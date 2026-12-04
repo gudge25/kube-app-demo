@@ -10,7 +10,7 @@ data:
   AUTO_START_SESSIONS: "true"
   MEDIA_DOWNLOAD_ENABLED: "false"
   SEARCH_ENABLED: "false"
-  ENABLE_SWAGGER: "false"
+  ENABLE_SWAGGER: "true"
   # Traffic arrives via the Cloudflare tunnel (namespace `cloudflare`, 2 replicas on different
   # nodes; pod IPs change on restart), which connects from a pod IP and forwards the real client
   # in X-Forwarded-For. OpenWA only honours that header when the direct peer matches this list,
